@@ -1,0 +1,6 @@
+{
+  "name": "Bản đồ 3D Phân bố Dân tộc Thái tại Việt Nam",
+  "description": "Bản đồ địa hình 3D tương tác mô phỏng sự phân bố dân số, các nhóm địa phương và dòng di cư của cộng đồng dân tộc Thái trên 63 tỉnh thành Việt Nam theo Tổng điều tra Dân số 2019.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
